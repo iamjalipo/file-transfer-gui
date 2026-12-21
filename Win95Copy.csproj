@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Win95Copy</AssemblyName>
+    <RootNamespace>Win95Copy</RootNamespace>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Authors>windows-new-face</Authors>
+    <Product>Classic Windows 95 File Transfer</Product>
+    <Description>Safe standalone Windows 95/98 style file copy and move dialog for Windows 10/11.</Description>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+</Project>

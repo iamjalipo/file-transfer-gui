@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Win95CopySetup</AssemblyName>
+    <RootNamespace>Win95Copy</RootNamespace>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <Product>Win95 Classic File Transfer Setup</Product>
+    <Version>1.0.0</Version>
+    <Authors>windows-new-face</Authors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Win95Theme.cs" Link="Win95Theme.cs" />
+    <Compile Include="..\ClassicControls.cs" Link="ClassicControls.cs" />
+    <Compile Include="..\ClassicIconFactory.cs" Link="ClassicIconFactory.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\dist\payload.zip" LogicalName="payload.zip" />
+  </ItemGroup>
+
+</Project>
