@@ -55,6 +55,50 @@ Behind every copy operation is a rigorously unscientific trajectory engine tossi
 
 ---
 
+## 🧮 Formal Proofs & Laws of Eggplant Physics
+
+*Peer-reviewed by zero physicists, strictly verified against [ClassicFolderAnimation.cs](ClassicFolderAnimation.cs).*
+
+### Theorem 1 — Center-of-Basket Swish Convergence
+For any basket of width $W = 36\text{ px}$ with rim origin $x_L$ (source) and $x_R$ (target), define the **Swish** trajectory for normalized flight time $t \in [0, 1]$:
+
+$$x(t) = \left(x_L + \frac{W}{2}\right) + (x_R - x_L)\,t, \qquad y(t) = y_0 - h\,\sin^{3/4}(\pi t)$$
+
+where $h \in [26, 32]\text{ px}$ is the randomized apex height.
+
+**Proof.**
+1. At launch ($t = 0$): $x(0) = x_L + 18$ and $y(0) = y_0 - h\cdot 0 = y_0$ (exact horizontal center of source basket).
+2. At apex ($t = \tfrac{1}{2}$): $\sin(\tfrac{\pi}{2}) = 1 \implies y\!\left(\tfrac{1}{2}\right) = y_0 - h$, and by symmetry $y'(t) = -\frac{3\pi h}{4}\sin^{-1/4}(\pi t)\cos(\pi t) = 0$.
+3. At impact ($t = 1$): $x(1) = x_R + 18$ and $y(1) = y_0$ (exact center of target basket).
+4. Because the exponent $\tfrac{3}{4} < 1$, the vertical launch and drop speeds diverge near the rims ($\lim_{t \to 0^+} |y'(t)| = \infty$), producing the iconic **vertical pop-out & crisp basket drop**. $\blacksquare$
+
+### Theorem 2 — Conservation of Angular Eggplant Momentum
+Each eggplant spins at constant angular velocity parameterized by a random sign $s \in \{-1, +1\}$ and boost $\Delta\theta \sim \mathcal{U}(0, 180^\circ)$:
+
+$$\theta(t) = s\,(360^\circ + \Delta\theta)\,t \implies \omega = \frac{d\theta}{dt} = \text{const}, \quad \alpha = \frac{d^2\theta}{dt^2} = 0$$
+
+Since no external torque acts on the eggplant in the Windows 95 vacuum ($\tau_{\text{net}} = 0$), every toss completes **at least one full 360° spin** before landing — or flying into the void. $\blacksquare$
+
+### Theorem 3 — The Airball Divergence Criterion
+When the RNG selects an **Airball** ($\text{roll} \ge 83$), an extra gravitational betrayal term activates past $t_c = 0.55$:
+
+$$y_{\text{airball}}(t) = y_0 - h\sin(\pi t) + 190\,(t - 0.55)^2 \cdot \mathbf{1}_{t > 0.55}$$
+
+Differentiating twice for $t > 0.55$ yields a constant downward acceleration anomaly:
+
+$$\frac{d^2 y_{\text{airball}}}{dt^2} = \pi^2 h \sin(\pi t) + 380 > 0 \quad \forall\, t \in (0.55, 1]$$
+
+Thus the eggplant strictly accelerates away from the target basket and exits the dialog frame, regardless of user hope or prayer. $\blacksquare$
+
+### Theorem 4 — Fundamental Theorem of File Integrity Under Vegetable Chaos
+Let $M \in \{\text{Swish}, \text{Overshoot}, \text{Airball}\}$ be the visual throw outcome, and let $B_i$ be the event that byte $i$ is faithfully transferred by `FileTransferEngine`. Because the animation layer shares **zero mutable state** with the I/O stream:
+
+$$P(M \neq \text{Swish}) = 0.18 + 0.17 = 0.35, \qquad P(B_i \mid M) = P(B_i) = 1$$
+
+Therefore, even when 100% of your eggplants fly into the stratosphere, **100% of your bytes arrive intact**. $\blacksquare$
+
+---
+
 ## ⚙️ How Safe `Ctrl+V` Interception Works
 
 Unlike DLL-injecting Explorer mods, **Win95Copy** never touches `explorer.exe` or system files, so it **survives Windows updates cleanly**.
